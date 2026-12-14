@@ -60,7 +60,7 @@ type PaymentOptionProps = {
    CONFIGURATION
 ========================================================= */
 
-const TELEGRAM_PROFILE_URL = "https://t.me/knotty_lillian";
+const TELEGRAM_PROFILE_URL = "https://t.me/knotty_emiliaa";
 
 /* =========================================================
    LOGIN CREDENTIALS
